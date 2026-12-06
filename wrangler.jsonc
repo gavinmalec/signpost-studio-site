@@ -1,0 +1,6 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "signpost-studio",
+  // Needed by `npx wrangler preview`, which Cloudflare runs for non-main branch builds.
+  "previews": {}
+}
